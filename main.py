@@ -5,7 +5,7 @@ Airline-overbooking excuse: the wrong century is a rebooking, landed with the mi
 """
 import os
 
-LINE = "Sorry I'm in 1825 — my century was overbooked, so they rebooked me on an earlier one: middle seat, no legroom, hardtack for dinner."
+LINE = "Sorry I'm in 1825 — my century was overbooked, so they rebooked me here: middle seat, no legroom, hardtack for dinner."
 CAP = 140
 
 
