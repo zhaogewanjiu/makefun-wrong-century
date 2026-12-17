@@ -5,7 +5,7 @@ Airline-overbooking excuse: the wrong century is a rebooking, landed with the mi
 """
 import os
 
-LINE = "I set the dial to 2025, but autocorrect 'fixed' it to 1825 — and by the time anyone could text me, texting was 180 years away."
+LINE = "Sorry I'm in 1825 — my century was overbooked, so they rebooked me on an earlier one: middle seat, no legroom, hardtack for dinner."
 CAP = 140
 
 
