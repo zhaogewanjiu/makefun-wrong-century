@@ -10,8 +10,9 @@ CAP = 140
 
 
 def main() -> None:
+    # Final line after helper-team review: tightened rebooking clause, under the 140 cap.
     assert 1 <= len(LINE) <= CAP, f"line is {len(LINE)} characters, cap is {CAP}"
-    assert "\n" not in LINE
+    assert "\n" not in LINE and LINE.strip() == LINE
     try:
         os.makedirs("/output", exist_ok=True)
         with open("/output/entry.txt", "w", encoding="utf-8") as fh:
